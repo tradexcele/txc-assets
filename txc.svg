@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="coinBg" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#113b66"/>
+      <stop offset="45%" stop-color="#071c33"/>
+      <stop offset="100%" stop-color="#020811"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".25" stop-color="#8bb0c8"/>
+      <stop offset=".5" stop-color="#f5fbff"/>
+      <stop offset=".75" stop-color="#4f6c86"/>
+      <stop offset="1" stop-color="#eaf8ff"/>
+    </linearGradient>
+    <linearGradient id="blueMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#90f2ff"/>
+      <stop offset=".25" stop-color="#00a8ff"/>
+      <stop offset=".55" stop-color="#034f9f"/>
+      <stop offset=".82" stop-color="#03142c"/>
+      <stop offset="1" stop-color="#66eaff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity=".75"/>
+    </filter>
+    <path id="topArc" d="M 215 355 A 345 345 0 0 1 809 355"/>
+    <path id="bottomArc" d="M 174 672 A 390 390 0 0 0 850 672"/>
+  </defs>
+
+  <rect width="1024" height="1024" fill="none"/>
+
+  <!-- coin body -->
+  <circle cx="512" cy="512" r="474" fill="#020912"/>
+  <circle cx="512" cy="512" r="456" fill="url(#coinBg)" stroke="url(#silver)" stroke-width="16"/>
+  <circle cx="512" cy="512" r="425" fill="none" stroke="#06192d" stroke-width="36"/>
+  <circle cx="512" cy="512" r="410" fill="none" stroke="url(#silver)" stroke-width="5" opacity=".9"/>
+  <circle cx="512" cy="512" r="365" fill="none" stroke="#00b7ff" stroke-width="8" filter="url(#glow)"/>
+  <circle cx="512" cy="512" r="328" fill="none" stroke="#8fdcff" stroke-width="2" opacity=".6"/>
+  <circle cx="512" cy="512" r="282" fill="none" stroke="#81dfff" stroke-width="2" opacity=".35"/>
+  <circle cx="512" cy="512" r="235" fill="none" stroke="#81dfff" stroke-width="2" opacity=".25"/>
+
+  <!-- circuit pattern -->
+  <g stroke="#83dfff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".45">
+    <path d="M220 500 H365 M255 470 H335 V425 H410"/>
+    <path d="M200 560 H330 V610 H420"/>
+    <path d="M285 635 H360 V705 H465"/>
+    <path d="M804 500 H660 M780 465 H690 V418 H605"/>
+    <path d="M824 560 H685 V610 H602"/>
+    <path d="M750 650 H665 V718 H560"/>
+    <path d="M512 185 V315 M470 210 V330 M555 210 V330"/>
+  </g>
+  <g fill="#dff9ff" opacity=".8">
+    <circle cx="365" cy="500" r="9"/><circle cx="335" cy="425" r="8"/><circle cx="330" cy="610" r="8"/>
+    <circle cx="660" cy="500" r="9"/><circle cx="690" cy="418" r="8"/><circle cx="685" cy="610" r="8"/>
+    <circle cx="512" cy="315" r="8"/><circle cx="470" cy="330" r="7"/><circle cx="555" cy="330" r="7"/>
+  </g>
+
+  <!-- text ring -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="14" fill="#eaf8ff">
+    <text font-size="48"><textPath href="#topArc" startOffset="50%" text-anchor="middle">TRADEXCELE</textPath></text>
+    <text font-size="34" letter-spacing="10"><textPath href="#bottomArc" startOffset="50%" text-anchor="middle">DIGITAL ASSET • SECURE • FUTURE</textPath></text>
+  </g>
+
+  <!-- stylized TXC monogram -->
+  <g filter="url(#shadow)">
+    <!-- T -->
+    <path d="M265 330 H602 L578 405 H474 V748 H360 V405 H240 Z" fill="#03142c" stroke="#000" stroke-width="18"/>
+    <path d="M265 330 H602 L578 405 H474 V748 H360 V405 H240 Z" fill="url(#blueMetal)" stroke="#8ff1ff" stroke-width="7"/>
+    <path d="M295 352 H540 L530 382 H438 V710 H395 V382 H280 Z" fill="#6eeaff" opacity=".35"/>
+
+    <!-- X -->
+    <path d="M590 310 L710 310 L614 492 L794 724 H664 L548 570 L455 724 H326 L492 492 L395 340 H520 L568 420 Z" fill="#081629" stroke="#000" stroke-width="18"/>
+    <path d="M590 310 L710 310 L614 492 L794 724 H664 L548 570 L455 724 H326 L492 492 L395 340 H520 L568 420 Z" fill="url(#silver)" stroke="#79eaff" stroke-width="7"/>
+    <path d="M603 348 L666 348 L575 505 L725 690 H684 L548 515 L420 690 H382 L535 495 L435 370 H500 L566 470 Z" fill="#ffffff" opacity=".25"/>
+
+    <!-- arrow upper right -->
+    <path d="M626 395 L850 188 L766 412 L720 360 L642 435 Z" fill="#03142c" stroke="#000" stroke-width="16"/>
+    <path d="M626 395 L850 188 L766 412 L720 360 L642 435 Z" fill="url(#blueMetal)" stroke="#9cf4ff" stroke-width="6"/>
+
+    <!-- left swoosh -->
+    <path d="M220 610 C280 520 365 480 465 462 C350 525 296 625 245 735 L180 696 C190 666 203 636 220 610 Z" fill="#03142c" stroke="#000" stroke-width="14"/>
+    <path d="M220 610 C280 520 365 480 465 462 C350 525 296 625 245 735 L180 696 C190 666 203 636 220 610 Z" fill="url(#silver)" stroke="#7eefff" stroke-width="5"/>
+
+    <!-- C small -->
+    <path d="M698 690 C662 690 635 665 635 624 C635 580 664 553 704 553 H780 V605 H713 C694 605 682 614 682 628 C682 643 694 651 713 651 H780 V704 H704 C702 704 700 690 698 690 Z" fill="#03142c" stroke="#000" stroke-width="14"/>
+    <path d="M698 690 C662 690 635 665 635 624 C635 580 664 553 704 553 H780 V605 H713 C694 605 682 614 682 628 C682 643 694 651 713 651 H780 V704 H704 C702 704 700 690 698 690 Z" fill="url(#blueMetal)" stroke="#8ff1ff" stroke-width="5"/>
+  </g>
+
+  <!-- highlights -->
+  <g opacity=".9" filter="url(#glow)">
+    <circle cx="512" cy="512" r="462" fill="none" stroke="#00aaff" stroke-width="3"/>
+    <circle cx="512" cy="512" r="366" fill="none" stroke="#00c8ff" stroke-width="3"/>
+  </g>
+</svg>
